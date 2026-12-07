@@ -40,6 +40,7 @@ Built by onlydevs from the onlydevs-starter template. Personal work of Abhinav a
 ## Style
 
 - FILL IN: the client's brand: colours, font, tone.
+- Our brand: every client site credits onlydevs. Put `<BuiltBy />` (components/BuiltBy.tsx) in the footer's bottom row: "Site by" and the onlydevs logo, linking to onlydevs.co.in. Keep it small. Use `onDark` on a dark footer. Make sure nothing fixed (a chat button, a bubble) covers it.
 - Respect "reduce motion": no animation when it is on.
 - Every page works on phones first.
 
