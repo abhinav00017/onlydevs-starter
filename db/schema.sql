@@ -1,0 +1,10 @@
+-- The project's database schema. Empty in the starter.
+-- Keep every statement safe to run more than once (IF NOT EXISTS).
+-- Run it with: npm run db:migrate
+--
+-- Example:
+-- CREATE TABLE IF NOT EXISTS things (
+--   id text PRIMARY KEY,
+--   created_at timestamptz NOT NULL DEFAULT now(),
+--   name text NOT NULL
+-- );

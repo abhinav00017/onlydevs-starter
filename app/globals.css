@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* Brand tokens. New project: swap these for the client's colours. */
+:root {
+  --brand: #6f32d6;
+  --brand-strong: #5a24b8;
+  --brand-soft: #f1eafc;
+  --ink: #14272f;
+  --muted: #5e676b;
+  --canvas: #f2f7f8;
+  --line: #dbe5e7;
+  --card: #ffffff;
+}
+
+@theme inline {
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-soft: var(--brand-soft);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-canvas: var(--canvas);
+  --color-line: var(--line);
+  --color-card: var(--card);
+  --font-sans: var(--font-sans-face);
+}
+
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--brand-soft);
+  color: var(--ink);
+}
+
+/* One clear focus ring everywhere, for keyboard users. */
+:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* "Reduce motion": no smooth scroll, no transitions, no animations. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
