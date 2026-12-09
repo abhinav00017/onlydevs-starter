@@ -30,7 +30,7 @@ Built by onlydevs from the onlydevs-starter template. Personal work of Abhinav a
 
 - Next.js 16.4 (App Router, `cacheComponents`, `partialPrefetching`), React 19.3, TypeScript strict, `@/*` alias.
 - Tailwind CSS v4 through the Turbopack loader. Brand tokens live in `app/globals.css`.
-- `motion` for animation, `lucide-react` for icons, `zod` for input checks.
+- `motion` for animation, `lenis` for opt-in smooth scroll, `lucide-react` for icons, `zod` for input checks.
 - Neon Postgres through `lib/db` (`getQuery`). Schema in `db/schema.sql`, run with `npm run db:migrate`.
 - Tests: Vitest, Testing Library, jsdom, in `tests/`. Database tests use PGlite, so they need no network.
 - Hosting: Vercel.
@@ -39,7 +39,10 @@ Built by onlydevs from the onlydevs-starter template. Personal work of Abhinav a
 
 ## Style
 
-- FILL IN: the client's brand: colours, font, tone.
+- For any new site, page or section, follow the site-design skill (.claude/skills/site-design). Start from the client's brief (`docs/brief-template.md`) and the client's own context. Every site invents its own ideas.
+- Motion plumbing only: `components/motion/` (Reveal, LineReveal, Magnetic, SmoothScroll, optional Intro), `components/ui/Photo.tsx` with `lib/photos.ts`, and `lib/motion.ts` (this site's motion values). Sections are built fresh per client. Brand tokens are marked in `app/globals.css`; fonts in `app/layout.tsx`. All starter values are placeholders.
+- Normal cursor. No custom cursors (Abhinav, for every client).
+- FILL IN: the client's concept, colours, fonts, tone and motion personality, each with the context it came from.
 - Our brand: every client site credits onlydevs. Put `<BuiltBy />` (components/BuiltBy.tsx) in the footer's bottom row: "Site by" and the onlydevs logo, linking to onlydevs.co.in. Keep it small. Use `onDark` on a dark footer. Make sure nothing fixed (a chat button, a bubble) covers it.
 - Respect "reduce motion": no animation when it is on.
 - Every page works on phones first.

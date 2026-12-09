@@ -1,63 +1,103 @@
 @import "tailwindcss";
+/* Only used when a page opts in to <SmoothScroll> (components/motion/SmoothScroll.tsx). Harmless otherwise. */
+@import "lenis/dist/lenis.css";
 
-/* Brand tokens. New project: swap these for the client's colours. */
+/*
+ * ============================================================================================
+ * BRAND TOKENS. New project: every value here is a neutral placeholder. Replace them with choices taken from the
+ * client's context (their logo, signage, place, light). See .claude/skills/site-design (SKILL.md, fonts.md).
+ * ============================================================================================
+ */
 :root {
-  --brand: #6f32d6;
-  --brand-strong: #5a24b8;
-  --brand-soft: #f1eafc;
-  --ink: #14272f;
-  --muted: #5e676b;
-  --canvas: #f2f7f8;
-  --line: #dbe5e7;
-  --card: #ffffff;
+  /* Colour. Placeholders: near-black on off-white, no accent. */
+  --ink: #111111; /* main text */
+  --paper: #fafafa; /* page background */
+  --accent: #111111; /* the client's brand colour */
+  --accent-ink: #fafafa; /* text on the accent. Check contrast: 4.5:1 or more */
+  --muted: #5c5c5c; /* quiet text on paper (4.5:1 or more) */
+  --line: rgb(17 17 17 / 0.14); /* hairlines on paper */
+  --line-dark: rgb(255 255 255 / 0.16); /* hairlines on ink */
+
+  /* The display face's character, for the `font-display` utility. Tune per font and per concept. */
+  --display-weight: 700;
+  --display-tracking: -0.02em;
+  --display-leading: 1;
+  --display-stretch: 100%;
 }
 
 @theme inline {
-  --color-brand: var(--brand);
-  --color-brand-strong: var(--brand-strong);
-  --color-brand-soft: var(--brand-soft);
   --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
   --color-muted: var(--muted);
-  --color-canvas: var(--canvas);
   --color-line: var(--line);
-  --color-card: var(--card);
-  --font-sans: var(--font-sans-face);
+  --color-line-dark: var(--line-dark);
+  /*
+   * Font slots, filled by next/font variables in app/layout.tsx. Use only the slots the concept needs.
+   * An empty slot falls back to the system face. The display slot (--font-display-face) is read by the
+   * `font-display` utility below and falls back to the sans slot.
+   */
+  --font-sans: var(--font-sans-face, ui-sans-serif, system-ui, sans-serif);
+  --font-mono: var(--font-mono-face, ui-monospace, monospace);
+  --font-serif: var(--font-serif-face, ui-serif, Georgia, serif);
 }
+/* ============================================================================================ */
 
 html {
   color-scheme: light;
-  scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background: var(--canvas);
+  background: var(--paper);
   color: var(--ink);
   overflow-x: clip;
 }
 
 ::selection {
-  background: var(--brand-soft);
-  color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
 }
 
-/* One clear focus ring everywhere, for keyboard users. */
+/* One clear focus ring everywhere, for keyboard users. currentColor keeps it visible on paper and on ink. */
 :focus-visible {
-  outline: 3px solid var(--brand);
-  outline-offset: 3px;
-  border-radius: 6px;
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 4px;
 }
 
-/* "Reduce motion": no smooth scroll, no transitions, no animations. */
+/* Anchor jumps stop clear of a fixed nav. */
+[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* Display type, if the concept has a separate display face. Its character comes from the tokens above. */
+@utility font-display {
+  font-family: var(--font-display-face, var(--font-sans-face, ui-sans-serif, system-ui, sans-serif));
+  font-weight: var(--display-weight);
+  font-stretch: var(--display-stretch);
+  letter-spacing: var(--display-tracking);
+  line-height: var(--display-leading);
+}
+
+/*
+ * "Reduce motion": no transitions, no CSS animations, every reveal shown at rest.
+ * The primitives also check it in code (useReducedMotion), and MotionProvider makes motion respect it.
+ */
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
   *,
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+  [data-intro] {
+    display: none !important;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
   }
 }

@@ -15,12 +15,14 @@ npm run dev
 
 Then fill in:
 
-1. `package.json`: the `name`.
-2. `CLAUDE.md`: every line marked FILL IN.
-3. `lib/site.ts`: name, domain, url, tagline, email.
-4. `app/globals.css` and `app/layout.tsx`: the client's colours and font.
-5. `.claude/memory/decisions.md`: the start date, client and repo.
-6. This README: replace it with the project's own.
+1. `docs/brief-template.md`: copy it to `docs/brief.md` and fill it with Abhinav. Design starts from it (`.claude/skills/site-design`).
+2. `package.json`: the `name`.
+3. `CLAUDE.md`: every line marked FILL IN.
+4. `lib/site.ts`: name, domain, url, tagline, email.
+5. `app/globals.css`, `app/layout.tsx` and `lib/motion.ts`: the client's colours, fonts and motion (all starter values are placeholders).
+6. `.claude/memory/decisions.md`: the start date, client and repo.
+7. `app/page.tsx` and `lib/photos.ts`: delete the test bench and its placeholder photo; build the client's page fresh.
+8. This README: replace it with the project's own.
 
 ## Checks
 
