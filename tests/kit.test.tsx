@@ -1,5 +1,6 @@
 import { act, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { BuiltBy } from "@/components/BuiltBy";
 import { Intro } from "@/components/motion/Intro";
 import { IntroProvider, useIntro } from "@/components/motion/IntroState";
 import { Magnetic } from "@/components/motion/Magnetic";
@@ -136,5 +137,20 @@ describe("Photo", () => {
       </div>,
     );
     expect(screen.queryByText("Sample photo")).toBeNull();
+  });
+});
+
+describe("BuiltBy (our credit)", () => {
+  it("shows the normal wordmark by default", () => {
+    render(<BuiltBy />);
+    const img = document.querySelector("[data-built-by] img");
+    expect(img?.getAttribute("src")).toBe("/brand/onlydevs-wordmark.png");
+  });
+
+  it("keeps our purple on a dark footer: the on-dark file, no invert filter", () => {
+    render(<BuiltBy onDark />);
+    const img = document.querySelector("[data-built-by] img");
+    expect(img?.getAttribute("src")).toBe("/brand/onlydevs-wordmark-ondark.png");
+    expect(img?.className).not.toMatch(/invert|brightness/);
   });
 });

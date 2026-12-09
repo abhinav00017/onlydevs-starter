@@ -20,6 +20,8 @@ export const BUILT_BY = {
   url: "https://onlydevs.co.in",
   /** The onlydevs wordmark (purple "only", dark "devs"). 1256 × 440. */
   logo: { src: "/brand/onlydevs-wordmark.png", alt: "onlydevs", width: 1256, height: 440 },
+  /** The same wordmark for dark footers (purple "only", white "devs"). 1256 × 440. */
+  logoOnDark: { src: "/brand/onlydevs-wordmark-ondark.png", width: 1256, height: 440 },
 } as const;
 
 /** Every public page, for the sitemap. Add new pages here. */

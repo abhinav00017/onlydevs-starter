@@ -47,7 +47,9 @@ When a moment you invented needs one of these techniques, read the recipe to lea
 
 **Navigation.** People must be able to reach every part of the page and the main action. How the nav looks and behaves is a design choice per site.
 
-**Footer credit.** `<BuiltBy />` in the footer's bottom row. Use `onDark` on a dark footer. Nothing fixed may cover it.
+**Footer credit.** `<BuiltBy />` in the footer's bottom row. Use `onDark` on a dark footer; it keeps our purple. Nothing fixed may cover it.
+
+**Maps.** If the site shows a map, use the exact coordinates. Never search by business name: it can match another business.
 
 ## The plan, written down
 

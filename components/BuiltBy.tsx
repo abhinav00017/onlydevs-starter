@@ -4,9 +4,10 @@ import { BUILT_BY } from "@/lib/site";
  * The onlydevs credit: "Site by" and our logo, linking to onlydevs.co.in. Put it in the footer's bottom row of every
  * client site. Keep it small and quiet; it should never compete with the client's own name.
  *
- * `onDark`: on a dark footer the logo's dark "devs" would vanish, so the whole logo turns white.
+ * `onDark`: on a dark footer the logo's dark "devs" would vanish, so it uses the on-dark file: white "devs", our purple kept.
  */
 export function BuiltBy({ onDark = false, className = "" }: { onDark?: boolean; className?: string }) {
+  const logo = onDark ? BUILT_BY.logoOnDark : BUILT_BY.logo;
   return (
     <a
       href={BUILT_BY.url}
@@ -20,11 +21,11 @@ export function BuiltBy({ onDark = false, className = "" }: { onDark?: boolean; 
       {/* A plain img: works with any next/image loader a project sets up (a custom loader may only serve photos). */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src={BUILT_BY.logo.src}
+        src={logo.src}
         alt=""
-        width={BUILT_BY.logo.width}
-        height={BUILT_BY.logo.height}
-        className={`h-5 w-auto transition-transform duration-300 group-hover:-translate-y-0.5 motion-reduce:group-hover:translate-y-0 ${onDark ? "brightness-0 invert" : ""}`}
+        width={logo.width}
+        height={logo.height}
+        className="h-5 w-auto transition-transform duration-300 group-hover:-translate-y-0.5 motion-reduce:group-hover:translate-y-0"
       />
     </a>
   );

@@ -30,6 +30,9 @@ Write this out in the report, one row per signature moment:
 
 Run `npm run dev` and open the page. Make sure the browser tab is visible: hidden tabs pause animation frames.
 
+The main session runs these checks: a subagent cannot start the preview.
+Take screenshots only after any intro has finished. A reload plays it again.
+
 Check at three sizes:
 
 - **375 × 812** (phone)
@@ -50,11 +53,20 @@ At each size:
 - [ ] Normal cursor everywhere.
 - [ ] No console errors.
 
+On the 375 phone:
+
+- [ ] Every scroll-linked section: screenshot at five or more scroll points. Nothing blows up, nothing meant to be covered shows, nothing scrolls sideways.
+
+Once:
+
+- [ ] The tab shows the client's favicon (`app/icon.png`, `app/apple-icon.png`), not the starter's.
+
 ## Reduce motion
 
 - [ ] Turn on "reduce motion" (macOS: System Settings › Accessibility › Display › Reduce motion; or Chrome DevTools › Rendering › Emulate prefers-reduced-motion).
 - [ ] No intro. No movement anywhere. Every section shows at rest and still reads well.
 - [ ] Pinned sections fall back to plain layouts.
+- [ ] Every text and every "Sample photo" tag still shows.
 
 ## Content
 
@@ -62,11 +74,15 @@ At each size:
 - [ ] No made-up logos, numbers, reviews, quotes or testimonials.
 - [ ] Nothing repeats without a reason.
 - [ ] `lib/site.ts` holds the site-wide facts; nothing is hard-coded elsewhere.
+- [ ] Every unconfirmed fact is marked `// CONFIRM:` in code and listed in `docs/confirm-with-client.md`.
+- [ ] Grep the sibling repos in `~/passion-projects/` for each phone, WhatsApp and email. None may be copied from another client.
+- [ ] If there is a map: it uses exact coordinates. A test checks no map URL holds the business name. Open the embed and the directions link in a browser.
 
 ## Access
 
 - [ ] Tab through the page. Focus is always visible. The skip link works.
 - [ ] Text contrast is 4.5:1 or more, including text on brand colours.
+- [ ] Brand-coloured text is measured, not guessed. If the brand colour fails as text, add a darker text shade.
 
 ## Then
 

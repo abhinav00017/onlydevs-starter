@@ -20,11 +20,13 @@ Built by onlydevs from the onlydevs-starter template. Personal work of Abhinav a
 - Commit as Abhinav Naidu Chintala <abhinavch53@gmail.com>. Never the work email. Check `git config user.email` before the first commit.
 - Never paste, print or commit secrets. Never read or copy `.env*` files into commits.
 - Sibling repos in `~/passion-projects/` are for reference only. Do not edit them from here.
+- Client repos start private: `gh repo create <name> --private`, or Private on github.com.
 
 ## Content rules
 
 - FILL IN: the client's rules on wording, contact details, pricing and claims.
 - Honest proof only. No made-up logos, numbers, reviews or testimonials.
+- Mark every unconfirmed fact `// CONFIRM:` in code. List each one in `docs/confirm-with-client.md`.
 
 ## Stack
 
@@ -43,7 +45,7 @@ Built by onlydevs from the onlydevs-starter template. Personal work of Abhinav a
 - Motion plumbing only: `components/motion/` (Reveal, LineReveal, Magnetic, SmoothScroll, optional Intro), `components/ui/Photo.tsx` with `lib/photos.ts`, and `lib/motion.ts` (this site's motion values). Sections are built fresh per client. Brand tokens are marked in `app/globals.css`; fonts in `app/layout.tsx`. All starter values are placeholders.
 - Normal cursor. No custom cursors (Abhinav, for every client).
 - FILL IN: the client's concept, colours, fonts, tone and motion personality, each with the context it came from.
-- Our brand: every client site credits onlydevs. Put `<BuiltBy />` (components/BuiltBy.tsx) in the footer's bottom row: "Site by" and the onlydevs logo, linking to onlydevs.co.in. Keep it small. Use `onDark` on a dark footer. Make sure nothing fixed (a chat button, a bubble) covers it.
+- Our brand: every client site credits onlydevs. Put `<BuiltBy />` (components/BuiltBy.tsx) in the footer's bottom row: "Site by" and the onlydevs logo, linking to onlydevs.co.in. Keep it small. Use `onDark` on a dark footer; it keeps our purple. Make sure nothing fixed (a chat button, a bubble) covers it.
 - Respect "reduce motion": no animation when it is on.
 - Every page works on phones first.
 

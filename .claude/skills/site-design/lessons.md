@@ -72,6 +72,7 @@ IN_VIEW = { once: true, margin: "0px 0px -10% 0px" };
 - **Changed:** the starter's `lib/motion.ts` now holds neutral placeholder values, not THE COMMUNITY's ("do both suggestions too"). Its values are kept above, for reference only.
 - **Changed:** kickoff is an interview. Claude asks Abhinav short questions to fill the brief, instead of a form he fills alone.
 - **Rule:** Claude asks only about facts and decides all design itself. "u shouldn't be asking every design decision, coz that's where ur creativity comes in ryt?" No plan approval: Claude builds the full draft, then shows it with a "why" list.
+- **Changed (2026-12-09):** the later Fitt Eats fixes became checks in `checklist.md`, not design rules.
 
 ## What this adds up to
 

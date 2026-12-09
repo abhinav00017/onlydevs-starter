@@ -72,3 +72,5 @@ Anything new that starts hidden needs `data-reveal` too.
 - **Hidden browser tabs pause animation frames.** If something looks stuck in a test browser, check that the tab is visible before calling it a bug.
 - **Sticky breaks under `overflow: hidden`.** No ancestor between a sticky element and the page may have it. Use `overflow-x: clip` where you must clip.
 - **Next 16 renamed `priority` to `preload` on `next/image`.** Use `preload` only on the photos seen first.
+- **Reduce motion never hides text or a "Sample photo" tag.** If a site hides scroll-only layers under reduce motion, keep every label and text out of them.
+- **Tune growth by measured size, not scroll progress.** The same scroll grows a small phone element far more. Check it on a 375-wide phone.

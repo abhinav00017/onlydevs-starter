@@ -67,5 +67,5 @@ The build was "not crazy good". The fonts were not named as the cause, but a lig
 
 - A face that is not variable needs `weight` (and `style` for italics). `next/font` fails the build without it.
 - Extra axes (`wdth`, `opsz`, `SOFT`) load only if listed in `axes`. Without `wdth`, Archivo cannot stretch.
-- Check the numbers in the main face. Add `font-variant-numeric: lining-nums` if digits sit unevenly.
+- Look at the digits with the client's real numbers (prices, counts, times). Some display faces use old-style figures, so "11" can read as "II". If so, set `font-variant-numeric: lining-nums` on those numbers.
 - Every face is a download. Fewer faces load faster.

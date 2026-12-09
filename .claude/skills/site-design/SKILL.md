@@ -42,6 +42,7 @@ Do these in order. Do not write section code before step 6.
    - Anything he does not know yet is written as "not known yet". Never fill a gap with a guess.
    - Then write the filled brief to `docs/brief.md` and show it to him. Get his OK on the facts before step 3.
    - If he prefers to fill the template himself, let him, then ask about any blank or vague line.
+   - Make the favicon now: `app/icon.png` (512) and `app/apple-icon.png` (180), from the client's own logo or initials. Its design is yours.
 2. **List the client's world.** From the brief, before any section, font or motion choice. Write it down:
    - **What they do**, in their own words.
    - **The people:** who comes, who works there, what they want.
