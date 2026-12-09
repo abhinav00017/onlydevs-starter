@@ -24,6 +24,7 @@ Write this out in the report, one row per signature moment:
 - [ ] No section layout is reused as is from an earlier client. New colours on an old layout counts as reuse.
 - [ ] Fonts, colours, type scale, motion personality, images and the intro (or no intro) each name the context item they came from.
 - [ ] `lib/motion.ts` and the tokens in `app/globals.css` hold this client's values, not the starter's placeholders.
+- [ ] No design question left for Abhinav. Every choice is made, and explained in the "why" list.
 
 ## In a real browser
 
@@ -69,6 +70,7 @@ At each size:
 
 ## Then
 
-- Show Abhinav locally. Say what you tested and what you did not.
+- Show Abhinav the finished draft locally, with the "why" list: each big choice and the context item it came from. Say what you tested and what you did not.
+- Do not offer him design options to pick from. If he wants a change, he will say so.
 - Commit and push only after his OK. Deploy only on his word.
 - Log his decisions in `.claude/memory/decisions.md`, dated, the same turn.

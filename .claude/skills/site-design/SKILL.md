@@ -23,12 +23,26 @@ The bar is a set of qualities, not a past site:
 No earlier site is a layout to aim at. THE COMMUNITY reached this bar for a cafe; Fitt Eats reached it for a meal plan
 only once it found its own idea (`lessons.md`). The next client reaches it with ideas from its own world.
 
+## Asking versus deciding
+
+Abhinav: "u shouldn't be asking every design decision, coz that's where ur creativity comes in ryt?"
+
+- **Claude asks only about facts it cannot know:** the business, the client's world, confirmed facts (phone, hours, prices, names), real photos, must-haves, hard no's, and budget for paid libraries or services.
+- **Claude decides all design on its own:** the concept, signature moments, fonts, colours, type scale, layout, sections, image placement, motion personality, and whether there is an intro.
+- **Never ask Abhinav to pick between design options.** Make the call, build it, and explain it.
+- What the client has already fixed (their logo, their brand colours, their hard no's) is a fact. Design within it.
+
 ## The order of work
 
-Do these in order. Do not write section code before step 7.
+Do these in order. Do not write section code before step 6.
 
-1. **Read the brief.** `docs/brief-template.md`, filled in by Abhinav. If it is missing, ask him. Do not guess the business.
-2. **List the client's world.** Before any section, font or motion choice. Write it down:
+1. **Interview Abhinav to fill the brief.** Do not hand him a form. Ask him short questions, a few at a time (two or three per message), in plain English, using "Interview questions" in `docs/brief-template.md`. Facts and the client's world only: the business, the client's world (people, place, things, rhythm of the day, customers' words, signs and print), confirmed facts, photos, must-haves, things to avoid, what the client has already fixed, and budget.
+   - Ask about facts, never guess them. Follow up on vague answers.
+   - Never ask which fonts, colours, layout, feel or "vibe" he wants. That is Claude's job.
+   - Anything he does not know yet is written as "not known yet". Never fill a gap with a guess.
+   - Then write the filled brief to `docs/brief.md` and show it to him. Get his OK on the facts before step 3.
+   - If he prefers to fill the template himself, let him, then ask about any blank or vague line.
+2. **List the client's world.** From the brief, before any section, font or motion choice. Write it down:
    - **What they do**, in their own words.
    - **The people:** who comes, who works there, what they want.
    - **The place:** the street, the room, the light, the sounds.
@@ -37,10 +51,11 @@ Do these in order. Do not write section code before step 7.
    - **Their customers' words:** how customers talk about them. Slang, phrases, reviews they confirmed.
 3. **Find the concept.** One idea from that list. See `concept.md`.
 4. **Invent the signature moments.** New for this site: one or two by default, more if the context earns them. Each must trace back to an item on the list. See "The freshness rules" below.
-5. **Choose everything else from the context, not from defaults.** Fonts (`fonts.md`), colours (`app/globals.css` tokens), type scale, layout and sections (`sections.md`), images (`images.md`), motion personality (`lib/motion.ts`, `motion.md`), and whether there is an intro at all. Write one line per choice saying which context item it came from.
-6. **Show the plan to Abhinav** before building a whole site: the context list, the concept, the signature moments, the section list.
-7. **Build.** With the primitives in `components/motion/` and fresh code in the project's own `components/sections/`.
-8. **Check it.** Every line of `checklist.md`, including the freshness check, in a real browser. Then show Abhinav locally.
+5. **Choose everything else from the context, not from defaults.** Fonts (`fonts.md`), colours (`app/globals.css` tokens), type scale, layout and sections (`sections.md`), images (`images.md`), motion personality (`lib/motion.ts`, `motion.md`), and whether there is an intro at all. Write one line per choice saying which context item it came from. Log them in the project's decisions.
+6. **Build the full draft.** With the primitives in `components/motion/` and fresh code in the project's own `components/sections/`. No approval gate before this: Abhinav reacts to a finished thing, not a plan.
+7. **Check it.** Every line of `checklist.md`, including the freshness check, in a real browser.
+8. **Show it locally, with a short "why" list.** Each big choice (concept, each signature moment, type, colour, motion personality, intro or not) and the context item it came from. Say what you tested and what you did not.
+9. **Take his feedback.** His reactions go into the project's `.claude/memory/decisions.md`, dated. If a reaction applies to every client, add it to `lessons.md` in the starter too.
 
 ## The freshness rules
 
@@ -62,7 +77,7 @@ These are rules, not taste. Taste (scale, palette, motion vocabulary) comes from
 - **Reduce motion is respected everywhere.** With it on, there is no animation and everything is shown at rest.
 - **Normal cursor.** No custom cursors, on any client site (Abhinav, 9 Dec 2026).
 - **Our credit stays visible.** `<BuiltBy />` in the footer's bottom row. Nothing fixed (a chat bubble, a button) may cover it.
-- **Ask, do not assume.** If a fact, a photo or a choice is unclear, ask Abhinav.
+- **Ask about facts, never guess them. Decide design yourself.** If a fact or a photo is unclear, ask Abhinav. Never ask him to choose a design.
 - **Run the checks.** `checklist.md`, every line, before Abhinav sees it.
 
 ## The kit: plumbing only

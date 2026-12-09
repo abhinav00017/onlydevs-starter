@@ -29,6 +29,22 @@ For another client, scale, palette and motion vocabulary come from that client's
 - **A map at the end:** a cafe needs people to find the door. Another client's page ends at its own action.
 - **Its signatures, named by Abhinav on 8 Dec 2026:** the name curtain with a counter, the corner polaroids, the wide centred headline that shrinks, the horizontal photo-card rail, the round book button. Off limits in recognisable form.
 
+### THE COMMUNITY's motion values, for reference only
+
+Its personality was "fast out, long soft landing". These were the starter's placeholders until 9 Dec 2026. Do not reuse them as a default; derive each client's own.
+
+```ts
+EASES = { out: [0.22, 1, 0.36, 1], inOut: [0.76, 0, 0.24, 1], count: [0.65, 0, 0.35, 1], settle: [0.16, 1, 0.3, 1] };
+DURATION = { fast: 0.45, base: 0.9, slow: 1.1, cover: 0.9 };
+STAGGER = { line: 0.09, letter: 0.035, item: 0.12 };
+SPRING = {
+  magnetic: { stiffness: 220, damping: 16, mass: 0.6 }, // a little bounce
+  parallax: { stiffness: 60, damping: 18 }, // slow, heavy card drift
+  track: { stiffness: 120, damping: 30, mass: 0.3 },
+};
+IN_VIEW = { once: true, margin: "0px 0px -10% 0px" };
+```
+
 ## 2026-12-08 — THE COMMUNITY
 
 - **Liked:** the client's logo only as the favicon, not in the header.
@@ -53,6 +69,9 @@ For another client, scale, palette and motion vocabulary come from that client's
 - **Asked for:** "every site must be in its own creativity and crazy good, and have their own creativity by their context."
 - **Concern:** a kit of ready-made sections would make every site reuse the old ones. So the starter ships only motion plumbing; past moments are recipes, for learning the technique.
 - **Rule for every client:** normal cursor. "yes normal cursor for all."
+- **Changed:** the starter's `lib/motion.ts` now holds neutral placeholder values, not THE COMMUNITY's ("do both suggestions too"). Its values are kept above, for reference only.
+- **Changed:** kickoff is an interview. Claude asks Abhinav short questions to fill the brief, instead of a form he fills alone.
+- **Rule:** Claude asks only about facts and decides all design itself. "u shouldn't be asking every design decision, coz that's where ur creativity comes in ryt?" No plan approval: Claude builds the full draft, then shows it with a "why" list.
 
 ## What this adds up to
 

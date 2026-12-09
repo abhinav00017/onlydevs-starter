@@ -15,7 +15,7 @@ npm run dev
 
 Then fill in:
 
-1. `docs/brief-template.md`: copy it to `docs/brief.md` and fill it with Abhinav. Design starts from it (`.claude/skills/site-design`).
+1. The brief: Claude interviews Abhinav about facts and the client's world (questions in `docs/brief-template.md`), writes `docs/brief.md`, and gets his OK on the facts. Claude then makes every design choice itself (`.claude/skills/site-design`).
 2. `package.json`: the `name`.
 3. `CLAUDE.md`: every line marked FILL IN.
 4. `lib/site.ts`: name, domain, url, tagline, email.

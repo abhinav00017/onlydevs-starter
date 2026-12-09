@@ -51,7 +51,7 @@ When a moment you invented needs one of these techniques, read the recipe to lea
 
 ## The plan, written down
 
-Before building a whole site, write the plan and show Abhinav:
+Write the plan for yourself before building. It is not for approval. It becomes the "why" list you show with the finished draft:
 
 ```
 Context: <the client's world, 20 to 30 items>

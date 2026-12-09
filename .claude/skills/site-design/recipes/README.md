@@ -30,6 +30,6 @@ bring them back in recognisable form.
 
 How to use a recipe:
 
-1. Start from the client's context list (SKILL.md, step 1), never from this folder.
+1. Start from the client's context list (SKILL.md, step 2), never from this folder.
 2. If a moment you invented needs a technique here (a pinned scroll, a mask reveal), read the recipe for the technique.
 3. Build it new: its own shape, placement, timing and meaning, taken from the client.

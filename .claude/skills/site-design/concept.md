@@ -14,7 +14,7 @@ Without one, a site is a pile of nice sections. That is what "not crazy good" lo
 6. **Turn it into moments.** Ask: how does this item move? How does it look up close? What happens to it over a day? Each answer is a possible signature moment.
 7. **Run the "any client" test.** Could this concept, or any moment, sit on another client's site? If yes, make it more specific.
 
-Write the context list, the concept and its moments at the top of the project's decisions log. Ask Abhinav to OK it before building.
+Write the context list, the concept and its moments at the top of the project's decisions log, then build. Do not ask Abhinav to approve the concept: he sees it, with the reasons, in the "why" list that comes with the finished draft.
 
 ## Everything else comes from the context too
 

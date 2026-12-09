@@ -39,7 +39,7 @@ Built by onlydevs from the onlydevs-starter template. Personal work of Abhinav a
 
 ## Style
 
-- For any new site, page or section, follow the site-design skill (.claude/skills/site-design). Start from the client's brief (`docs/brief-template.md`) and the client's own context. Every site invents its own ideas.
+- For any new site, page or section, follow the site-design skill (.claude/skills/site-design). Start by interviewing Abhinav to fill the client's brief (`docs/brief-template.md` → `docs/brief.md`), then work from the client's own context. Every site invents its own ideas.
 - Motion plumbing only: `components/motion/` (Reveal, LineReveal, Magnetic, SmoothScroll, optional Intro), `components/ui/Photo.tsx` with `lib/photos.ts`, and `lib/motion.ts` (this site's motion values). Sections are built fresh per client. Brand tokens are marked in `app/globals.css`; fonts in `app/layout.tsx`. All starter values are placeholders.
 - Normal cursor. No custom cursors (Abhinav, for every client).
 - FILL IN: the client's concept, colours, fonts, tone and motion personality, each with the context it came from.
@@ -57,7 +57,7 @@ npm run typecheck && npm run lint && npm test && npm run build
 
 ## How we work
 
-- Speak plainly. Short, simple, straight. One point at a time. Do not assume; ask.
+- Speak plainly. Short, simple, straight. One point at a time. Do not assume facts; ask. Design choices are Claude's to make (site-design skill).
 - Show changes locally first. Commit and push only after Abhinav's OK.
 - No deploy per change; deploy on his word.
 - When Abhinav makes a decision in chat, add it to `.claude/memory/decisions.md` in the same turn, dated.

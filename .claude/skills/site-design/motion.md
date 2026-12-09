@@ -15,8 +15,8 @@ Before any animation, decide how this client moves. Take it from the rhythm and 
 Write it in one line in the plan, with the context item it came from.
 Then set `lib/motion.ts` once, for the whole site. All primitives read from it.
 
-The values in the starter's `lib/motion.ts` are THE COMMUNITY's (fast out, long soft landing). They are placeholders.
-Replace them for every client.
+The values in the starter's `lib/motion.ts` are neutral placeholders: plain CSS curves and middle-of-the-road timings,
+with no site's feel. Replace them for every client. Past clients' values are in `lessons.md`, for reference only.
 
 ## The values in lib/motion.ts
 
