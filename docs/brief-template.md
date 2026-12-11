@@ -91,7 +91,7 @@ The design comes from this. Write what you saw and heard, in plain words.
 
 ## Already fixed by the client
 
-- **Logo, brand colours, brand font** they must keep (files go in `public/brand/`):
+- **Logo, brand colours, brand font** they must keep (files go in `public/brand/`). How much of a brand colour the site uses is Claude's call:
 - **Sites or brands the client named**, if any:
 
 ## Confirmed facts

@@ -1,6 +1,6 @@
 # Lessons
 
-What Abhinav liked and rejected, dated, from the decision logs of THE COMMUNITY (`~/passion-projects/the-community`) and Fitt Eats (`~/passion-projects/fitt-eats`).
+What Abhinav liked and rejected, dated, from the decision logs of THE COMMUNITY (`~/passion-projects/the-community`), Fitt Eats (`~/passion-projects/fitt-eats`) and Ameya Enterprises (`~/passion-projects/ameya-enterprises`).
 Newest at the bottom. Add to it when he decides something.
 
 Most of these are lessons about one client's context. They are not rules for the next client.
@@ -24,7 +24,7 @@ For another client, scale, palette and motion vocabulary come from that client's
 
 - **Huge type:** headlines at about 7vw to 15vw, body small and quiet. A loud flyer for a room full of people.
 - **Black and white design, photos in full colour:** people were the colour.
-- **A calm base around the big moments:** line reveals and fade-ups everywhere else, so the signatures landed.
+- **A moving moment in every section:** about nine scroll-linked moments, one per section, on a quiet black and white base. The big signatures still stood out.
 - **Mono uppercase labels and an italic serif accent:** its typographic signature. Not a pattern for others.
 - **A map at the end:** a cafe needs people to find the door. Another client's page ends at its own action.
 - **Its signatures, named by Abhinav on 8 Dec 2026:** the name curtain with a counter, the corner polaroids, the wide centred headline that shrinks, the horizontal photo-card rail, the round book button. Off limits in recognisable form.
@@ -74,9 +74,35 @@ IN_VIEW = { once: true, margin: "0px 0px -10% 0px" };
 - **Rule:** Claude asks only about facts and decides all design itself. "u shouldn't be asking every design decision, coz that's where ur creativity comes in ryt?" No plan approval: Claude builds the full draft, then shows it with a "why" list.
 - **Changed (2026-12-09):** the later Fitt Eats fixes became checks in `checklist.md`, not design rules.
 
+## 2026-12-11 — Ameya Enterprises (custom-branded water bottles)
+
+The main session ran the skill, then handed the build to a subagent. Abhinav saw half-done builds.
+
+- **Rejected:** a drawn preform-to-bottle hero. "the hero one is not at all natural, looks worst".
+- **Rejected:** pink glows and fills from the client's black, pink and white. "u can decrease pink part greatly".
+- **Rejected:** a thin serif from the logo for headlines. "wtf is font, u can use attractive, wow font". Then Bricolage Grotesque: "not so cool or modern".
+- **Rejected:** a 3D bottle. "if u doing this, this looks shit".
+- **Rejected:** the preform blowing idea, from the production process. "bottle blowing up thing, move away from it, plz dont use that".
+- **Rejected:** a hero with a photo in a card and the headline below. "the hero page is shit, can we make wow, crazy animations there".
+- **Rejected (a friend, Abhinav agreed):** "every section is too big, and it s not fittting into the user screem".
+- **Asked for:** "bottles and all should be luxurious and natural". The old AI Studio draft "is lot better looking ... just saying its natural".
+- **What worked:** real photos, and images Abhinav made with Gemini from Claude's prompts in `docs/image-prompts.md`. A hero where a water drop falls and fills the headline: "the hero one is fine". Mostly black and white, pink small. Sections cut to about one screen.
+- **It took about five rounds.** THE COMMUNITY, designed and built by one session, "came out crazy good" on its first build.
+
+The seven lessons, for every client (Abhinav, 11 Dec 2026: "yes, put all seven in the starter"):
+
+1. The session that runs the kickoff designs and builds the first draft itself. No half-done builds shown.
+2. Natural photos come before the build. If none fit, write image prompts and wait. Never draw the product.
+3. The headline font must wow on its own. The logo's type is a hint, not the source.
+4. The brand colour is an accent, not a flood. The base is strict and quiet.
+5. The concept comes from how the customer should feel, not from how the product is made.
+6. The first screen must wow, and every section moves.
+7. Every section fits one screen on a phone and on a desktop, unless it is a pinned sequence.
+
 ## What this adds up to
 
 - Commit to one concept, taken from the client's own world. Half-measures read as "not crazy good".
+- Wow first: the first screen, the font, natural photos. Then fit it all to the client.
 - Craft is reusable. Signatures and layouts are not.
 - Never let anything cover the words or the credit.
 - Honesty is not optional, even in a pitch draft.

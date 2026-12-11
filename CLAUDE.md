@@ -42,6 +42,8 @@ Built by onlydevs from the onlydevs-starter template. Personal work of Abhinav a
 ## Style
 
 - For any new site, page or section, follow the site-design skill (.claude/skills/site-design). Start by interviewing Abhinav to fill the client's brief (`docs/brief-template.md` → `docs/brief.md`), then work from the client's own context. Every site invents its own ideas.
+- The session that runs the kickoff writes the concept and builds the full first draft itself. No subagent designs or builds it. This is a deliberate exception to Abhinav's global "subagents build" rule, for client site design (Abhinav, 11 Dec 2026). Subagents may take side jobs (tests, the Ogi chat port, image prompts, checks) and later small fixes.
+- Never show Abhinav a half-done build. Collect his feedback and fix it all in the next full round.
 - Motion plumbing only: `components/motion/` (Reveal, LineReveal, Magnetic, SmoothScroll, optional Intro), `components/ui/Photo.tsx` with `lib/photos.ts`, and `lib/motion.ts` (this site's motion values). Sections are built fresh per client. Brand tokens are marked in `app/globals.css`; fonts in `app/layout.tsx`. All starter values are placeholders.
 - Normal cursor. No custom cursors (Abhinav, for every client).
 - FILL IN: the client's concept, colours, fonts, tone and motion personality, each with the context it came from.

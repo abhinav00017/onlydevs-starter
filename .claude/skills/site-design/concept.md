@@ -1,18 +1,21 @@
-# Concept: from the client's world to one idea
+# Concept: from a feeling to one idea
 
-A concept is one idea, taken from the client's context, that decides everything else.
+A concept is one idea that makes a visitor feel one thing. An item from the client's context carries it.
+It decides everything else.
 It picks the signature moments, the shapes, the type, the colours, the speed and the words.
 Without one, a site is a pile of nice sections. That is what "not crazy good" looked like.
 
 ## How to find it
 
-1. **List the client's world** (SKILL.md, step 2): what they do, the people, the place, the objects, the rhythm, their customers' words. Aim for 20 to 30 items. Be concrete: "chairs pulled together" beats "community".
-2. **Circle the strongest items.** The ones only this client has, or has in a way no one else does.
-3. **Pick the feeling.** What should a visitor feel in the first five seconds? One feeling.
-4. **Find the overlap.** One circled item that carries the feeling. That is the concept.
+1. **Start from the feeling.** What should a visitor feel in the first five seconds? One feeling: luxury, natural, belonging, hunger, nerve. Take it from what the customer wants, not from what the client makes.
+2. **List the client's world** (SKILL.md, step 2): what they do, the people, the place, the objects, the rhythm, their customers' words. Aim for 20 to 30 items. Be concrete: "chairs pulled together" beats "community".
+3. **Circle the items that carry the feeling.** Prefer the ones only this client has, or has in a way no one else does.
+4. **Pick one.** The circled item that carries the feeling most strongly. That is the concept.
 5. **Say it in four words or fewer.** "The room fills up." "The plate." If it needs a sentence, it is not one idea yet.
-6. **Turn it into moments.** Ask: how does this item move? How does it look up close? What happens to it over a day? Each answer is a possible signature moment.
+6. **Turn it into moments.** Ask: how does this item make the visitor feel it? How does it move? How does it look up close? Each answer is a possible moment.
 7. **Run the "any client" test.** Could this concept, or any moment, sit on another client's site? If yes, make it more specific.
+
+**How it is made is not a concept.** Production steps, machines and factory processes are how the client works. Customers do not buy the process. They buy the feeling. A process belongs on the page only if the customer feels it.
 
 Write the context list, the concept and its moments at the top of the project's decisions log, then build. Do not ask Abhinav to approve the concept: he sees it, with the reasons, in the "why" list that comes with the finished draft.
 
@@ -20,8 +23,8 @@ Write the context list, the concept and its moments at the top of the project's 
 
 Not only the signature moments. Pick each of these from an item on the list, and write down which:
 
-- **Fonts.** A loud wide poster face for a room full of crowds. A chunky blunt face for a food brand that means business.
-- **Colours.** The client's own (logo, signage, uniform, product), or the colours of their place and light.
+- **Fonts.** Striking first (`fonts.md`). A loud wide poster face for a room full of crowds. A chunky blunt face for a food brand that means business.
+- **Colours.** A strict, quiet base: black and white, or another tight base from the context. The client's brand colour is an accent, in a few deliberate places. Never a flood.
 - **Layout.** How their world is arranged: a room seen from the door, a plate seen from above, a timetable, a counter.
 - **Images.** Their people, their place, their things. Close or wide, by the concept.
 - **Motion speed.** The tempo of their day. A gym is quick and hard. A tailor is slow and exact. Tune `lib/motion.ts` once, for the whole site.
@@ -52,23 +55,34 @@ These are the links from context to choice. Never reuse the choices.
   - A ring in four quarters filling as you read the four steps: the protocol.
 - **Type and colour:** a chunky, blunt face like the logo. The logo's green, black and paper, blocked by section like a meal box.
 
+## What Ameya Enterprises taught (a lesson, not a recipe)
+
+- **Context:** custom-branded water bottles for weddings, clubs, cafes and corporates. Clear bottles, labels with the host's name.
+- **First signature (rejected):** under the concept "Blank until it's yours", a preform blowing into a bottle. It came from the production process, not from a feeling. Drawn, then 3D, it looked fake. Then Abhinav dropped the idea itself: "bottle blowing up thing, move away from it, plz dont use that".
+- **The feeling it needed** (Abhinav): "bottles and all should be luxurious and natural".
+- **What worked:** a hero where a water drop falls and its ripple fills the headline with water. "the hero one is fine". It came after about five rounds.
+- **The lesson:** start from the feeling. The drop and the fill were Ameya's own; do not reuse them.
+
 ## Thinking examples for other domains
 
 > These are made-up examples of the thinking, not designs to reuse. A real client's own context will be different.
 
 **A neighbourhood gym.**
+- Feeling: pumped, part of the crew.
 - Context: the clank of plates, chalk dust, a whiteboard of the day's workout, a 6 a.m. crowd, counting reps out loud.
 - Concept: "count it out".
 - Moments: the hero headline lands in sets, one word per beat, with a rep counter that ticks with each scroll step. The class timetable is a chalk whiteboard whose lines get written as you scroll.
 - Speed: quick and hard. Short durations, little easing.
 
 **A small law firm.**
+- Feeling: in safe hands.
 - Context: case files, the weight of a signature, a reading room, precise wording, appointments by the hour.
 - Concept: "every word counts".
 - Moments: the hero line is set like a clause, and key words underline themselves as you read. Practice areas open like files pulled from a drawer, the tab lifting first.
 - Speed: slow and exact. Long, settled easing. No bounce.
 
 **A bakery.**
+- Feeling: warm, and it is fresh this morning.
 - Context: the 4 a.m. start, dough rising, the oven door, a chalk board of today's bakes, flour on everything.
 - Concept: "the first batch".
 - Moments: the intro is the oven light coming on, warming the screen from black to golden. Today's bakes rise into place on a board, each one a little later, like batches coming out.

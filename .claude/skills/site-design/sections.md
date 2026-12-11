@@ -21,7 +21,8 @@ For each job, ask: how would this client's world show it? A gym might show "who 
 ## The rules for planning
 
 - **Invent the sections.** Most sections on a new site are new. Earlier sites are not a parts bin.
-- **Signature moments:** one or two is the default. More is fine when the context earns them. Each traces to a context item (SKILL.md, "The freshness rules").
+- **Every section moves.** Each gets its own movement, tied to scroll where it fits. One or two are the big signature moments. The first screen is the strongest. Each traces to a context item (SKILL.md, "The freshness rules").
+- **Every section fits one screen.** At 375 × 812 and at 1440 × 900, no section is taller than the screen. Only a deliberate pinned or scroll sequence may be taller.
 - **No section layout reused as is.** Not from THE COMMUNITY, not from Fitt Eats, not from any later client. New colours on an old layout is still reuse.
 - **Every section earns its place.** It carries a confirmed fact, a feeling from the concept, or an action. Otherwise cut it.
 - **Nothing repeats.** Each fact, claim and call to action appears once. The main action may appear more than once if the page is long; decide where with the client's action in mind.
@@ -58,6 +59,7 @@ Write the plan for yourself before building. It is not for approval. It becomes 
 ```
 Context: <the client's world, 20 to 30 items>
 Concept: <four words or fewer>
+Feeling: <what a visitor feels in five seconds>
 Signature moments (new for this site):
 - <moment> — from <context item>
 Type: <faces and roles> — from <context item>
@@ -65,7 +67,7 @@ Colour: <palette> — from <context item>
 Motion personality: <one line> — from <context item>
 Intro: <none, or what and why> — from <context item>
 Sections:
-1. <job> — <what it shows> — <how it moves>
+1. <job> — <what it shows> — <how it moves> — <fits one screen, or pinned on purpose>
 2. ...
 Footer with credit.
 ```

@@ -64,8 +64,9 @@ Claude then:
 1. **Interviews you** about facts and the client's world: the business, their people, place, things, customers' words, confirmed facts, photos, must-haves and hard no's. It never asks about fonts, colours or layout.
 2. **Writes `docs/brief.md`** and asks you to OK the facts.
 3. **Fills in the project:** `CLAUDE.md` (every FILL IN line), `lib/site.ts`, `.claude/memory/decisions.md`, and this README.
-4. **Designs and builds the whole draft by itself**, from the client's context. Fonts, colours, layout, motion and the signature moments are its call.
-5. **Shows you the site locally** with a short "why" list: each big choice and the client detail it came from.
+4. **Lists every image the site needs** in `docs/image-prompts.md`. Your client's real photos first. Every other image gets a Gemini prompt for you to run; Unsplash photos stand in until they arrive.
+5. **Designs and builds the whole draft by itself**, in the same session, from the client's context. Fonts, colours, layout, motion and the signature moments are its call.
+6. **Shows you the site locally** with a short "why" list: each big choice and the client detail it came from. Never a half-done build.
 
 You react to the finished draft. Your feedback goes into the project's decisions.
 

@@ -23,6 +23,17 @@ Write this out in the report, one row per signature moment:
 - [ ] Each one passes the "any client" test: it would make no sense on another client's site.
 - [ ] No section layout is reused as is from an earlier client. New colours on an old layout counts as reuse.
 - [ ] Fonts, colours, type scale, motion personality, images and the intro (or no intro) each name the context item they came from.
+- [ ] The concept starts from a feeling, not from how the product is made.
+
+## Wow check
+
+- [ ] The first screen is the strongest moment on the page.
+- [ ] Every section has its own movement. One or two are the big signatures.
+- [ ] The headline face is attractive, modern and striking on its own. It is not the logo's face by default.
+- [ ] The base is strict and quiet. The brand colour shows only in a few deliberate places.
+- [ ] The photos are natural: the client's own, real people from Unsplash, or images from `docs/image-prompts.md`. No drawn, line-art or 3D product.
+- [ ] Every image on the list in `docs/image-prompts.md` is a real photo, a received image, or a labelled stand-in. None is drawn or 3D-rendered.
+- [ ] Each photo fits the facts (size of the room, what they sell, where they are). None is taken from another site or the references.
 - [ ] `lib/motion.ts` and the tokens in `app/globals.css` hold this client's values, not the starter's placeholders.
 - [ ] No design question left for Abhinav. Every choice is made, and explained in the "why" list.
 
@@ -44,6 +55,7 @@ At each size:
 - [ ] Scroll top to bottom, slowly, then fast. Nothing jumps, flickers or sticks.
 - [ ] **No overlaps.** No photo, chip, badge or button sits on a headline or on body text. Measure if unsure: compare each element's box with the text's own boxes (a `Range` over each line), not a full-width heading box.
 - [ ] No sideways scroll (`document.documentElement.scrollWidth` is the window width or less, allowing for the scrollbar).
+- [ ] **Every section fits one screen** at 375 × 812 and 1440 × 900. Measure each section's height against `innerHeight`. Only a deliberate pinned or scroll sequence may be taller.
 - [ ] Headlines are never cut off or broken mid-word.
 - [ ] If there is an intro: it plays once, then the page starts. A reload in the same tab gets the quick fade.
 - [ ] Every scroll-linked section runs forwards and backwards.
@@ -86,7 +98,8 @@ Once:
 
 ## Then
 
-- Show Abhinav the finished draft locally, with the "why" list: each big choice and the context item it came from. Say what you tested and what you did not.
+- Show Abhinav the finished draft locally, never a half-done build. Add the "why" list: each big choice and the context item it came from. Say what you tested and what you did not.
 - Do not offer him design options to pick from. If he wants a change, he will say so.
+- Collect his feedback, then fix it all in the next full round.
 - Commit and push only after his OK. Deploy only on his word.
 - Log his decisions in `.claude/memory/decisions.md`, dated, the same turn.
