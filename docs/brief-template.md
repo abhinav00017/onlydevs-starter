@@ -56,7 +56,7 @@ Ask two or three at a time, in plain English. Follow up on vague answers. Skip w
 **Already fixed by the client**
 
 21. Do they have a logo, brand colours or a brand font they must keep?
-22. Did the client name any sites or brands they like? (Only if they did. Do not ask Abhinav what he wants the site to look like: design is Claude's call.)
+22. Did the client name any sites or brands they like? (Only if they did. Do not ask Abhinav what he wants the site to look like: design is Claude's call. None is fine: Claude finds its own.)
 
 **Budget**
 
@@ -92,7 +92,7 @@ The design comes from this. Write what you saw and heard, in plain words.
 ## Already fixed by the client
 
 - **Logo, brand colours, brand font** they must keep (files go in `public/brand/`). How much of a brand colour the site uses is Claude's call:
-- **Sites or brands the client named**, if any:
+- **Sites or brands the client named**, if any (none is fine: Claude finds its own):
 
 ## Confirmed facts
 

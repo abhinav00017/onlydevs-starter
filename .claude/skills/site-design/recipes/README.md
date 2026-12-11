@@ -2,7 +2,9 @@
 
 > **Inspiration only.** These are techniques from earlier client sites, written down so you can learn how they work.
 > Build a fresh version per client, from that client's context. Never copy one as is.
+> A move may come back when it truly fits a client: reshaped, and named in the "why" list (SKILL.md, "The freshness rules").
 > None of them ships as a component. The kit in `components/motion/` is only the plumbing (how things move).
+> Recipes show how earlier moments were built. `../motion-vocabulary.md` names techniques to aim past. Neither is a menu.
 
 Each recipe says:
 
@@ -25,8 +27,8 @@ Each recipe says:
 | [scrub-showcase.md](scrub-showcase.md) | Fitt Eats (idea) | dishes served one after another |
 
 THE COMMUNITY's curtain intro, corner cards, shrinking centred headline, card rail and round book button were named by
-Abhinav as that site's signatures (8 Dec 2026). Another site that looked like them was rejected. Learn from them; do not
-bring them back in recognisable form.
+Abhinav as that site's signatures (8 Dec 2026). Another site that looked like them was rejected. Learn from them.
+One may come back only when it truly fits, reshaped; never the whole set, never THE COMMUNITY's look (11 Dec 2026).
 
 How to use a recipe:
 

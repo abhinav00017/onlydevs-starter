@@ -29,7 +29,8 @@ Do not invent curves inside sections. Add them to `lib/motion.ts`, so the site k
 
 ## Kinds of motion
 
-Every section moves; the first screen moves the most (SKILL.md, step 4). What moves, and how, comes from the concept. These are the building blocks:
+Every section moves; the first screen moves the most (SKILL.md, step 4). What moves, and how, comes from the concept.
+Named techniques, as a floor of ambition and not a menu, are in `motion-vocabulary.md`. These are the building blocks:
 
 **On enter.** Plays once when an element scrolls into view. `Reveal`, `LineReveal`, or your own with `useInView`.
 

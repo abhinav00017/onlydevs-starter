@@ -7,7 +7,7 @@ Without one, a site is a pile of nice sections. That is what "not crazy good" lo
 
 ## How to find it
 
-1. **Start from the feeling.** What should a visitor feel in the first five seconds? One feeling: luxury, natural, belonging, hunger, nerve. Take it from what the customer wants, not from what the client makes.
+1. **Start from the feeling.** What should a visitor feel in the first five seconds? One feeling: luxury, natural, belonging, hunger, nerve. Take it from what the customer wants, not from what the client makes. If Abhinav named a feeling at kickoff, start there.
 2. **List the client's world** (SKILL.md, step 2): what they do, the people, the place, the objects, the rhythm, their customers' words. Aim for 20 to 30 items. Be concrete: "chairs pulled together" beats "community".
 3. **Circle the items that carry the feeling.** Prefer the ones only this client has, or has in a way no one else does.
 4. **Pick one.** The circled item that carries the feeling most strongly. That is the concept.
@@ -16,6 +16,28 @@ Without one, a site is a pile of nice sections. That is what "not crazy good" lo
 7. **Run the "any client" test.** Could this concept, or any moment, sit on another client's site? If yes, make it more specific.
 
 **How it is made is not a concept.** Production steps, machines and factory processes are how the client works. Customers do not buy the process. They buy the feeling. A process belongs on the page only if the customer feels it.
+
+## References, given or found
+
+The bar is the best sites on the web, not the client's competitors.
+
+- **Given references.** Open and run every one. Write down what is good, what repeats, what is made up, and what we will not copy. Take energy and flow, never wording or gags.
+- **No references.** Find your own:
+  - 3 to 5 sites from the client's own industry, as an avoid list only. Write down what they all do (a stock hero, a services grid, no movement). None of that goes on our site.
+  - 3 to 5 crazy-good sites from any industry with the same feeling: award-level, strong motion, bold type. Take energy and craft, never layout or signature moves.
+- Write the audit (good, repeats, we won't copy) in the project's docs or decisions.
+
+## When the client's world is thin
+
+Dig before you decide it is small.
+
+- Look at their Instagram, Google reviews and Maps photos, and how customers talk about them.
+- Ask Abhinav a few more fact questions: who buys, why, and what the product or place feels like in hand.
+- Aim for 15 to 20 real details.
+- Facts found online still follow the honesty rules. Only confirmed facts go on the site. Quote a review only if it is confirmed.
+- A thin world still has a feeling. The feeling, the strict base, the wow font and natural photos carry the concept.
+
+## Write it down
 
 Write the context list, the concept and its moments at the top of the project's decisions log, then build. Do not ask Abhinav to approve the concept: he sees it, with the reasons, in the "why" list that comes with the finished draft.
 
@@ -31,7 +53,7 @@ Not only the signature moments. Pick each of these from an item on the list, and
 
 ## How THE COMMUNITY's choices came from its context
 
-These are the links from context to choice. Never reuse the choices.
+These are the links from context to choice. Reuse a choice only when it truly fits a new client, reshaped (SKILL.md, "The freshness rules").
 
 - **Context:** a cafe that is also a room anyone can book: biker groups, comedians, seminars, birthdays. People come to vibe.
 - **Concept:** "a room where crowds meet".
@@ -61,7 +83,7 @@ These are the links from context to choice. Never reuse the choices.
 - **First signature (rejected):** under the concept "Blank until it's yours", a preform blowing into a bottle. It came from the production process, not from a feeling. Drawn, then 3D, it looked fake. Then Abhinav dropped the idea itself: "bottle blowing up thing, move away from it, plz dont use that".
 - **The feeling it needed** (Abhinav): "bottles and all should be luxurious and natural".
 - **What worked:** a hero where a water drop falls and its ripple fills the headline with water. "the hero one is fine". It came after about five rounds.
-- **The lesson:** start from the feeling. The drop and the fill were Ameya's own; do not reuse them.
+- **The lesson:** start from the feeling. The drop and the fill were Ameya's own; they are not a default.
 
 ## Thinking examples for other domains
 

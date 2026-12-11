@@ -27,7 +27,7 @@ For another client, scale, palette and motion vocabulary come from that client's
 - **A moving moment in every section:** about nine scroll-linked moments, one per section, on a quiet black and white base. The big signatures still stood out.
 - **Mono uppercase labels and an italic serif accent:** its typographic signature. Not a pattern for others.
 - **A map at the end:** a cafe needs people to find the door. Another client's page ends at its own action.
-- **Its signatures, named by Abhinav on 8 Dec 2026:** the name curtain with a counter, the corner polaroids, the wide centred headline that shrinks, the horizontal photo-card rail, the round book button. Off limits in recognisable form.
+- **Its signatures, named by Abhinav on 8 Dec 2026:** the name curtain with a counter, the corner polaroids, the wide centred headline that shrinks, the horizontal photo-card rail, the round book button. Off limits in recognisable form. (Relaxed 11 Dec 2026: one may come back when it truly fits, reshaped. Never the cafe's whole look.)
 
 ### THE COMMUNITY's motion values, for reference only
 
@@ -54,7 +54,7 @@ IN_VIEW = { once: true, margin: "0px 0px -10% 0px" };
 - **Rejected:** the first build, a generic premium look. "Not crazy good." The AI Studio draft looked better.
 - **Rejected:** the dark rebuild. "Too dark."
 - **Rejected:** the light restyle. It "looks exactly like the community", and was "too much white, not inspiring".
-- **Lesson:** another client's craft can inspire, but its signatures and layout cannot be reused.
+- **Lesson:** another client's craft can inspire, but its look cannot be reused. (Since 11 Dec 2026, a single move or layout may come back when it truly fits, reshaped.)
 - **Liked:** a concept from its own world, "the plate", with its own intro, hero and signature section.
 - **What fixed its palette:** mostly light sections with bold black and green bands, blocked by section (about 40% black, 30% green, 30% paper). That was Fitt Eats' answer to "too dark" and "too much white". It is not a general rule.
 - **Rule:** no made-up quotes, numbers, ingredient claims or client names. Names only with written OK.
@@ -103,6 +103,7 @@ The seven lessons, for every client (Abhinav, 11 Dec 2026: "yes, put all seven i
 
 - Commit to one concept, taken from the client's own world. Half-measures read as "not crazy good".
 - Wow first: the first screen, the font, natural photos. Then fit it all to the client.
+- The bar is the best sites on the web, not the client's industry.
 - Craft is reusable. Signatures and layouts are not.
 - Never let anything cover the words or the credit.
 - Honesty is not optional, even in a pitch draft.

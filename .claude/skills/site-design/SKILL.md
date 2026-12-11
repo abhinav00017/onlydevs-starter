@@ -51,6 +51,8 @@ Subagents may take side jobs: tests, a port of the Ogi chat, image prompts, chec
    - Then write the filled brief to `docs/brief.md` and show it to him. Get his OK on the facts before step 3.
    - If he prefers to fill the template himself, let him, then ask about any blank or vague line.
    - Make the favicon now: `app/icon.png` (512) and `app/apple-icon.png` (180), from the client's own logo or initials. Its design is yours.
+   - **References.** Open and run every reference he gives, then write an audit. If he gives none, find your own: an industry avoid list and crazy-good sites from any industry. See `concept.md`, "References, given or found".
+   - **A thin world.** If the client's world looks small, dig before you accept it. See `concept.md`, "When the client's world is thin".
    - Start `docs/image-prompts.md` now, from `docs/image-prompts-template.md`. List the images the brief already calls for, and write their prompts. Abhinav can run them while you design. See `images.md`.
 2. **List the client's world.** From the brief, before any section, font or motion choice. Write it down:
    - **What they do**, in their own words.
@@ -60,7 +62,7 @@ Subagents may take side jobs: tests, a port of the Ogi chat, image prompts, chec
    - **The rhythm:** their day, their week, their season. Opening, rush, closing.
    - **Their customers' words:** how customers talk about them. Slang, phrases, reviews they confirmed.
 3. **Find the concept.** Start from how a visitor should feel in the first five seconds. Then pick the item on the list that carries that feeling. Not how the product is made. See `concept.md`.
-4. **Invent the moments.** Every section gets its own movement, tied to scroll where it fits. One or two of them are the big signature moments. The first screen is the strongest. Each must trace back to an item on the list. See "The freshness rules" below.
+4. **Invent the moments.** Every section gets its own movement, tied to scroll where it fits. One or two of them are the big signature moments. The first screen is the strongest. Each must trace back to an item on the list. `motion-vocabulary.md` sets the floor of ambition, not the menu. See "The freshness rules" below.
 5. **Choose everything else from the context, not from defaults.** Fonts (`fonts.md`: striking first), colours (`app/globals.css` tokens: a quiet base, the brand colour as an accent), type scale, layout and sections (`sections.md`), images (`images.md`), motion personality (`lib/motion.ts`, `motion.md`), and whether there is an intro at all. Write one line per choice saying which context item it came from. Log them in the project's decisions.
 6. **Get natural photos before any section code.** Finish the image list in `docs/image-prompts.md`: every image, section by section. The client's real photos first. Every other image gets a prompt; Unsplash photos of real people are stand-ins until it arrives. Never draw, line-art or 3D-render the product instead. Pick by eye, and check each photo against the facts. See `images.md`.
 7. **Build the full draft.** With the primitives in `components/motion/` and fresh code in the project's own `components/sections/`. No approval gate before this: Abhinav reacts to a finished thing, not a plan. Every section fits one screen, unless it is a deliberate pinned sequence.
@@ -72,9 +74,11 @@ Subagents may take side jobs: tests, a port of the Ogi chat, image prompts, chec
 
 - **Context first.** Every signature moment comes from something on the client's world list. If you cannot name the item, the moment fails.
 - **The "any client" test.** If a moment could sit on another client's site unchanged, it fails. Rework it until it only makes sense here.
-- **Invent new moments for every site.** Every section moves; one or two moments are the big signatures. None may be in `recipes/` or on an earlier client's site.
-- **No section layout reused as is.** Not from THE COMMUNITY, not from Fitt Eats, not from any later client. Re-skinning (new colours, same layout) is reuse.
-- **Recipes teach technique only.** `recipes/` explains how earlier moments worked (a pinned scroll, a mask reveal, a scroll-linked growth). Read them to learn how. Never rebuild one in recognisable form.
+- **Invent most moments for every site.** Every section moves; one or two moments are the big signatures. Most of the site is invented from the client's world. Every site invents at least one move of its own.
+- **Reuse sometimes, when it truly fits.** A move or a layout from an earlier client site may come back when it truly fits this client. Abhinav: "u can some times, not like never". Reshape it for this client: its content, photos, type and timing. Never drop it in unchanged.
+- **Never copy a whole earlier site or its look.** Not THE COMMUNITY, not Fitt Eats, not any later client. Re-skinning a whole site (new colours, same page) is copying.
+- **Name every reuse.** In the "why" list, name any reused move or layout and say why it fits this client.
+- **Recipes teach technique.** `recipes/` explains how earlier moments worked (a pinned scroll, a mask reveal, a scroll-linked growth). Read them to learn how. If one comes back, it follows the reuse rules above.
 - **The kit is plumbing only.** `components/motion/` is how things move (reveals, timing, reduce motion). It decides nothing about what a section looks like.
 
 ## The rules that never change
@@ -82,7 +86,7 @@ Subagents may take side jobs: tests, a port of the Ogi chat, image prompts, chec
 These are rules, not taste. Taste (scale, palette, motion vocabulary) comes from each client's context.
 
 - **One concept per site.** Every section, font and move serves it. If a section does not, cut it.
-- **Never the same site twice.** No concept, signature moment or section layout reused from an earlier client.
+- **Never the same site twice.** No whole site or look copied from an earlier client. A move or layout may come back sometimes, reshaped and named (see "The freshness rules").
 - **Honest content only.** Only facts the client confirmed. No made-up phone numbers, hours, prices, menus, numbers, logos, reviews or quotes. Sample photos are labelled.
 - **Phones first.** Design at 375 wide first. Then widen.
 - **Reduce motion is respected everywhere.** With it on, there is no animation and everything is shown at rest.
@@ -114,6 +118,7 @@ Anything bigger (an opening screen, a showcase, a band, a footer moment) is buil
 - `fonts.md`: how to pick a striking face that fits the context, with example pairings.
 - `sections.md`: how to plan a page, with examples of thinking (not choices to pick from).
 - `motion.md`: easing, timing, scroll-linked versus on-enter, reduce motion, known gotchas.
+- `motion-vocabulary.md`: named techniques as the minimum standard of ambition. A floor, not a menu; go beyond it.
 - `images.md`: natural photos before the build, image prompts, where photos go, sizes, real versus sample.
 - `checklist.md`: what to check before Abhinav sees it, including the freshness check.
 - `lessons.md`: what Abhinav liked and rejected, dated.

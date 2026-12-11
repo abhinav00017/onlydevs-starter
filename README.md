@@ -55,18 +55,68 @@ All four checks should pass on the fresh copy.
 
 ### 4. Start Claude in the new folder
 
-Open a new Claude Code session in `~/passion-projects/client-name` and say, for example:
+Fill in the angle brackets and paste it in a new Claude session in the project folder (`~/passion-projects/client-name`):
 
-> New client project: client-name. Start the kickoff.
+```text
+New client project: <client-name>. Use the site-design skill.
+
+THE CLIENT
+What they do: <what they sell or offer, who buys, where they are, what makes them money>.
+Real facts: <name, address, phone/WhatsApp, anything else confirmed>.
+Anything not listed is not known yet. Never make up facts, clients, logos, numbers or reviews.
+Main action: <what visitors should do: book / order / call / WhatsApp>.
+
+PHOTOS
+<client's real photos attached, or "none yet">.
+Before building, list every image the site needs, section by section, in
+docs/image-prompts.md, following docs/image-prompts-template.md. For each image with
+no real photo, write a prompt so I can generate it. Use free Unsplash photos of real
+people in real moments only as stand-ins until my images arrive, labelled as samples.
+Never draw or 3D-render the product. Never take photos from other sites or the
+references. Pick photos by eye and check each one fits the facts.
+
+REFERENCES
+<links / zips, or "none">. Open and run every one. Write down what is good, what repeats,
+what is made up, and what we will not copy. Take energy and flow, never wording or gags.
+If none: find 3-5 sites from the client's industry as an avoid list only, and 3-5
+crazy-good sites from any industry with the same feeling. The bar is the best sites
+on the web, not the client's competitors.
+Things I saw and loved: <"I like how <site> does <thing>", or "none">. These are
+references, not orders.
+
+FEELING AND LIMITS
+Feeling: <3-5 words, e.g. crazy, bold, luxurious, natural, playful>.
+Client's colours/logo: <e.g. black, pink and white; logo attached>.
+Don't want: <e.g. nothing too slow, or "none">.
+
+HOW TO BUILD IT
+Make it crazy good. Be as creative as you can. Nothing that looks like the client's industry.
+- Use motion-vocabulary.md as the minimum standard, not a menu. Go beyond it, and invent
+  at least one move from the client's world that is not on it.
+- You may sometimes reuse a move or layout from an earlier client site when it truly fits.
+  Reshape it, and never copy a whole site's look.
+- The concept comes from how the customer should feel, not from how the product is made.
+  The main action must be part of the design, not just a button.
+- Keep a strict, quiet base. The brand colour is an accent, not a flood.
+- Pick an attractive, modern, wow font. Don't copy the font from the client's logo.
+- The first screen must wow. Every section has its own movement, tied to scroll.
+  One or two are the big signature moments.
+- Every section fits one screen on phone and desktop.
+- Big type, lots of space, phones first, normal cursor, reduce motion respected.
+- You design and build the first draft yourself in this session. No subagent for the
+  design or the first build. Don't show me half-done work.
+- Check it in the browser at phone and desktop width before showing me.
+- Ask me only about facts. Decide all design yourself. Show me a finished draft
+  with a short list of why you made each big choice.
+```
 
 Claude then:
 
-1. **Interviews you** about facts and the client's world: the business, their people, place, things, customers' words, confirmed facts, photos, must-haves and hard no's. It never asks about fonts, colours or layout.
+1. **Interviews you** about the facts and the client's world the prompt left out. It never asks about fonts, colours or layout.
 2. **Writes `docs/brief.md`** and asks you to OK the facts.
 3. **Fills in the project:** `CLAUDE.md` (every FILL IN line), `lib/site.ts`, `.claude/memory/decisions.md`, and this README.
-4. **Lists every image the site needs** in `docs/image-prompts.md`. Your client's real photos first. Every other image gets a Gemini prompt for you to run; Unsplash photos stand in until they arrive.
-5. **Designs and builds the whole draft by itself**, in the same session, from the client's context. Fonts, colours, layout, motion and the signature moments are its call.
-6. **Shows you the site locally** with a short "why" list: each big choice and the client detail it came from. Never a half-done build.
+4. **Writes `docs/image-prompts.md`** for you to run in Gemini.
+5. **Designs and builds the whole draft**, then shows it to you locally with the "why" list.
 
 You react to the finished draft. Your feedback goes into the project's decisions.
 

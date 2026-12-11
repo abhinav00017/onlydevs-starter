@@ -23,7 +23,7 @@ For each job, ask: how would this client's world show it? A gym might show "who 
 - **Invent the sections.** Most sections on a new site are new. Earlier sites are not a parts bin.
 - **Every section moves.** Each gets its own movement, tied to scroll where it fits. One or two are the big signature moments. The first screen is the strongest. Each traces to a context item (SKILL.md, "The freshness rules").
 - **Every section fits one screen.** At 375 × 812 and at 1440 × 900, no section is taller than the screen. Only a deliberate pinned or scroll sequence may be taller.
-- **No section layout reused as is.** Not from THE COMMUNITY, not from Fitt Eats, not from any later client. New colours on an old layout is still reuse.
+- **Reuse a layout only when it truly fits.** Sometimes is fine; reshape it for this client and name it in the "why" list. Never copy a whole earlier site or its look (SKILL.md, "The freshness rules").
 - **Every section earns its place.** It carries a confirmed fact, a feeling from the concept, or an action. Otherwise cut it.
 - **Nothing repeats.** Each fact, claim and call to action appears once. The main action may appear more than once if the page is long; decide where with the client's action in mind.
 - **Plan the rhythm on purpose.** How sections alternate (light and dark, image and type, loud and quiet) comes from the concept. Write it in the plan.

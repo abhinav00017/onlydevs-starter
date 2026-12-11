@@ -12,16 +12,17 @@ All four pass. Paste the tail of each when you report.
 
 ## Freshness check
 
-Write this out in the report, one row per signature moment:
+Write this out in the report, one row per signature moment and per reused move or layout:
 
-| Signature moment | Context item it came from | Earlier client with something like it | Different how |
+| Moment or layout | Context item it came from | Earlier client with something like it | Different how, or why it fits |
 | --- | --- | --- | --- |
 | … | … | none / THE COMMUNITY / Fitt Eats / … | … |
 
 - [ ] Every signature moment names a real item from the client's context list.
-- [ ] None of them is in `recipes/`, or on THE COMMUNITY (`~/passion-projects/the-community`), or on Fitt Eats (`~/passion-projects/fitt-eats`), or on any later onlydevs client. Open those sites and compare.
-- [ ] Each one passes the "any client" test: it would make no sense on another client's site.
-- [ ] No section layout is reused as is from an earlier client. New colours on an old layout counts as reuse.
+- [ ] Compare with `recipes/`, THE COMMUNITY (`~/passion-projects/the-community`), Fitt Eats (`~/passion-projects/fitt-eats`) and any later onlydevs client. Open those sites.
+- [ ] A reused move or layout passes only if it truly fits this client, is reshaped (content, photos, type, timing) and is named in the "why" list.
+- [ ] Most of the site is new. At least one move is this site's own. No whole earlier site or look is copied.
+- [ ] Each moment passes the "any client" test: unchanged, it would make no sense on another client's site.
 - [ ] Fonts, colours, type scale, motion personality, images and the intro (or no intro) each name the context item they came from.
 - [ ] The concept starts from a feeling, not from how the product is made.
 
@@ -29,6 +30,7 @@ Write this out in the report, one row per signature moment:
 
 - [ ] The first screen is the strongest moment on the page.
 - [ ] Every section has its own movement. One or two are the big signatures.
+- [ ] Against `motion-vocabulary.md`: every section uses at least one technique; the first screen combines two or three. At least one move is not on the list. Most moves are new for this site.
 - [ ] The headline face is attractive, modern and striking on its own. It is not the logo's face by default.
 - [ ] The base is strict and quiet. The brand colour shows only in a few deliberate places.
 - [ ] The photos are natural: the client's own, real people from Unsplash, or images from `docs/image-prompts.md`. No drawn, line-art or 3D product.
